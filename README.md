@@ -21,7 +21,7 @@ Pipeline de Engenharia de Dados e Machine Learning para previsão de ativos fina
 
 ```bash
 # 1. Clone o repositório
-git clone [https://github.com/SEU_USUARIO/stock-prediction-engine.git](https://github.com/SEU_USUARIO/stock-prediction-engine.git)
+git clone [https://github.com/altaugust/stock-prediction-engine.git](https://github.com/altaugust/stock-prediction-engine.git)
 cd stock-prediction-engine
 
 # 2. Crie o ambiente virtual
